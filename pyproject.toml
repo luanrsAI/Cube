@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cube"
+version = "1.0.0"
+description = "Cube · 4-Core Multi-Agent Studio"
+requires-python = ">=3.11"
+dependencies = []
+license = {file = "LICENSE"}
+readme = "README.md"
+
+[project.scripts]
+cube = "cube.cli:main"
+
+[tool.setuptools]
+packages = ["cube", "web", "templates"]
+
+[tool.setuptools.package-data]
+web = ["*"]
+templates = ["*"]
